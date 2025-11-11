@@ -1,0 +1,23 @@
+{
+  "name": "restaurant-billing-website",
+  "version": "1.0.0",
+  "description": "Restaurant website with menu management, billing, and sales reporting",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["restaurant", "billing", "menu"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
